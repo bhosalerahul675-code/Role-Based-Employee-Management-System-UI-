@@ -107,9 +107,6 @@ function AdminDashboard() {
             >
               📋 Tasks
             </li>
-            <li className="mb-3" style={{ cursor: "pointer" }}>
-              📈 Reports
-            </li>
           </ul>
         </div>
 
